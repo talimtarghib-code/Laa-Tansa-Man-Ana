@@ -1,2 +1,2 @@
-# Laa-Tansa-Man-Ana
+# Laa-Tansa-Man-Anta
 Platform  sosial media kalangan santri
