@@ -466,7 +466,7 @@ input[type=range]{flex:1;accent-color:var(--brand);height:26px;width:100%}
    GAS_URL: URL deploy Apps Script; GAS_KEY: Script Property API_KEY
    Kosong = Mode Demo lokal. Demo: admin / admin123 · penghuni: 987654321
 ============================================================ */
-const CONFIG = { SUPABASE_URL:"", SUPABASE_KEY:"", GAS_URL:"", GAS_KEY:"latansa-rahasia" };
+const CONFIG = { SUPABASE_URL:"https://woqzbawjropnifutijug.supabase.co", SUPABASE_KEY:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndvcXpiYXdqcm9wbmlmdXRpanVnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxODEyOTQsImV4cCI6MjExMjc1NzI5NH0.418hPpVpIavJjyukmFGHavixNNfoxZMDy9i4qzooGOU", GAS_URL:"https://script.google.com/macros/s/AKfycbwF9eUD3o83gKff-b0L_WG45wOi-3xil_Okjbt6FrUk9rJSi39pvXfyjfBJ1WM94bvbuQ/exec", GAS_KEY:"31012008" };
 const REAL = !!(CONFIG.SUPABASE_URL && CONFIG.SUPABASE_KEY);
 const GAS  = !!CONFIG.GAS_URL;
 const DAY = 864e5, LS_DB="latansa_db_v4", LS_SES="latansa_ses_v4";
